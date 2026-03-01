@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "Nom": "admin",
+    "Prenom": "Admin",
+    "Email": "admin@admin.com",
+    "MotDePasse": "1234"
+  },
+  {
+    "Id": 2,
+    "Nom": "Mensah",
+    "Prenom": "Paul",
+    "Email": "admin2@mail.com",
+    "MotDePasse": "4567"  
+  }
+]

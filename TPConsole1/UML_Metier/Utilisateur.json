@@ -1,0 +1,45 @@
+[
+  {
+    "Id": 1,
+    "Nom": "Agbedoh",
+    "Prenom": "Herve",
+    "Email": "admin1@mail.com",
+    "MotDePasse": "1234",
+    "Role": "Admin"
+  },
+  ,
+  {
+    "Id": 3,
+    "Nom": "Koffi",
+    "Prenom": "Jean",
+    "Email": "fermier1@mail.com",
+    "MotDePasse": "1234",
+    "Role": "Fermier",
+    "Matricule": 1001
+  },
+  {
+    "Id": 4,
+    "Nom": "Amavi",
+    "Prenom": "Eric",
+    "Email": "fermier2@mail.com",
+    "MotDePasse": "1234",
+    "Role": "Fermier",
+    "Matricule": 1002
+  },
+  {
+    "Id": 5,
+    "Nom": "Doe",
+    "Prenom": "Sarah",
+    "Email": "client1@mail.com",
+    "MotDePasse": "1234",
+    "Role": "Client"
+  },
+  {
+    "Id": 6,
+    "Nom": "Johnson",
+    "Prenom": "Mike",
+    "Email": "client2@mail.com",
+    "MotDePasse": "1234",
+    "Role": "Client"
+  }
+]
